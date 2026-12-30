@@ -34,6 +34,14 @@ In order to use this template and build a Node.js application, you need to insta
 
 We recommend using an IDE for development, along with our [LSP-based IDE integration for `.slint` files](https://github.com/slint-ui/slint/blob/master/tools/lsp/README.md). You can also load this project directly in [Visual Studio Code](https://code.visualstudio.com) and install our [Slint extension](https://marketplace.visualstudio.com/items?itemName=Slint.slint).
 
+## License
+
+You can use, change, and sell the code in this template, and you don't have to keep a copyright notice for it.
+The `LICENSE` file is for your application, not for this template.
+It's an MIT license to fill in: add the year and your name, or replace the file with the license you choose.
+
+Slint has its own licenses, some of them free of charge. See [Slint's licensing options](https://slint.dev/pricing).
+
 ## Next Steps
 
 We hope that this template helps you get started and you enjoy exploring making user interfaces with Slint. To learn more
