@@ -60,6 +60,16 @@ The state your code set, such as properties and models, stays in place.
 Restart when you rename a property or callback that the code uses.
 Use live preview only during development.
 
+## UI Tests
+
+The tests in `tests` use [Slint UI Testing](https://testing.slint.dev), and run with `cd tests && uv run pytest`.
+They use the `slint-ui-dev` package from `devDependencies`.
+Keep its version the same as the version of `slint-ui`.
+When you change what the UI does, update the tests or add new ones.
+
+They need access to the `slint-testing` package.
+If the package index answers with 401, tell the user to follow the [installation steps](https://testing.slint.dev/install/), and don't ask for the token.
+
 ## Working on the UI
 
 - Check `.slint` changes without a full build with `slint-viewer --check ui`.
