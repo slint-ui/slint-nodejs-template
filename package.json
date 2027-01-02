@@ -6,6 +6,9 @@
     "dependencies": {
         "slint-ui": "^1.19.0"
     },
+    "devDependencies": {
+        "slint-ui-dev": "^1.19.0"
+    },
     "scripts": {
         "start": "node --import slint-ui/register ."
     }
